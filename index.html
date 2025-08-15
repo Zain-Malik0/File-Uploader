@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>File Uploader</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+<body>
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- Header Section -->
+    <div class="header-section">
+      <h1>UPLOAD FILES</h1>
+      <p>Upload files and you want to share with other memebers <br>JPG, PNG & GIF are allowed</p>
+    </div>
+
+    <!-- Drop Section -->
+    <div class="drop-section">
+      <div class="col">
+          <div class="cloud-icon">
+           <img src="images/cloud.png" alt="cloud">
+          </div>  
+          <span>Drag & Drop your files here <br> OR </span>
+          <button class="file-selector">Browse Files</button>
+          <input type="file" class="file-selector-input" multiple>
+      </div>
+      <div class="col">
+        <div class="drop-here">Drop Here</div>
+      </div>
+    </div>
+
+    <!-- List Section -->
+    <div class="list-section">
+      <div class="list-title">Uploaded Files</div>
+      <div class="list"></div>
+    </div>
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
